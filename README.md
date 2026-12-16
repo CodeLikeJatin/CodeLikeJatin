@@ -49,13 +49,13 @@ Building beautiful, responsive and user-friendly websites.
 
 ## 🎯 My 2026 Goals
 
-- [ ] Master HTML and CSS.
-- [ ] Improve Tailwind CSS skills.
-- [ ] Learn JavaScript.
+- [✔] Master HTML and CSS.
+- [✔] Improve Tailwind CSS skills.
+- [✔] Learn JavaScript.
 - [ ] Learn React.js.
 - [ ] Build 10+ frontend projects.
 - [ ] Create my personal portfolio.
-- [ ] Contribute to open-source projects.
+- [✔] Contribute to open-source projects.
 
 ---
 
